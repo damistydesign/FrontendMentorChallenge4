@@ -1,0 +1,163 @@
+/* Estilos globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 100%;
+    background: url(../images/bg-desktop.svg) no-repeat, hsl(257, 40%, 49%);
+    background-size: contain;
+    font-family: "Poppins", sans-serif;
+    height: 100vh;
+}
+
+.img__logo {
+    width: 230px;
+    height: auto;
+    margin-top: 1em;
+}
+
+main {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: max-content;
+    max-height: 100vh;
+    gap: 4em;
+    margin: 15px 4rem;
+    max-width: 100%;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 2em;
+}
+
+.hero img {
+    height: 26em;
+}
+
+.hero__container {
+    margin-top: 2.5rem;
+    max-width: 50%;
+}
+
+.logo__title {
+    font-size: 2.2rem;
+    color: #FFF;
+    font-weight: 600;
+    padding-bottom: 1em;
+}
+
+.text__container {
+    max-width: 95%;
+}
+
+.text__hero {
+    max-width: 95%;
+    color: #FFF;
+    font-weight: 300;
+}
+
+.btn__hero {
+    margin: 1rem 0.3rem;
+    padding: 0.6rem 2.7rem;
+    text-align: center;
+    border: none;
+    font-weight: 300;
+    font-size: 1em;
+    font-family: "Poppins", sans-serif;
+    border-radius: 25px;
+    cursor: pointer;
+    color: hsl(257, 40%, 49%);
+    box-shadow: 3px 4px 7px #000;
+    transition: color 300ms ease-in, background-color 300ms ease-in;
+}
+
+.btn__hero:hover {
+    color: #000;
+    background-color: #c8c8c8;
+}
+
+/* Footer - Estilos generales (no responsive) */
+footer {
+    width: 100%; /* Asegúrate de que el footer ocupe todo el ancho */
+    display: flex;
+    justify-content: flex-end; /* Alineado a la derecha por defecto */
+    align-items: center;
+    flex-direction: column;
+    margin-top: auto;
+    text-align: center;
+}
+
+.icons__footer {
+    display: flex;
+    justify-content: flex-end; /* Alinea los íconos a la derecha por defecto */
+    gap: 1em; /* Mueve los íconos a la derecha */
+    width: 100%;
+    margin-right: 15%;
+}
+
+.icon__link {
+    padding: 10px 15px;
+    text-align: center;
+    margin-right: 0;
+    border-radius: 50%;
+    border: 1px solid #FFF;
+}
+
+.icon__footer {
+    color: #FFF;
+    font-size: 1.5rem;
+    transition: color 300ms ease-in;
+}
+
+.icon__footer:hover{
+    color: rgba(190, 180, 190, 0.867);
+}
+
+/* Estilos para pantallas pequeñas (responsive) */
+@media (max-width: 1083px) {
+    body {
+        height: 100vh;
+    }
+
+    main {
+        margin: 25px auto;
+        min-height: 100%;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        height: 100%;
+    }
+
+    .logo__title {
+        padding-bottom: 15px;
+    }
+
+    .hero img {
+        max-width: 520px;
+        max-height: 340px;
+    }
+
+    .hero__container {
+        max-width: 90%;
+        text-align: center;
+        height: 500px;
+    }
+
+    /* Ajustes del footer para pantallas pequeñas */
+    footer {
+        justify-content: center; /* Centra el contenido del footer en pantallas pequeñas */
+    }
+
+    .icons__footer {
+        justify-content: center; /* Centra los íconos en pantallas pequeñas */
+        margin-right: 0; /* Elimina el margen derecho */
+        margin-bottom: 25px;
+    }
+}
